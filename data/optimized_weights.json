@@ -1,22 +1,22 @@
 {
-  "cycle_label": "auto-optimization-0b7a4500fdc890af7a7ed6c7902f3cfca671ba8e",
-  "optimized_at": "2026-12-21T02:58:26+0000",
+  "cycle_label": "auto-optimization-32bcb8a6ca7e4cf1797ac9be9f4d90bf37ddbe9a",
+  "optimized_at": "2026-12-28T03:45:37+0000",
   "weights": {
-    "hot_weight": 0.3479656962580434,
-    "cold_weight": 0.023061824362364827,
-    "neighbor_weight": 0.9341493430369734,
-    "carryover_weight": 0.099276355762116,
-    "reverse_weight": 0.2523414507091695,
-    "poisson_lambda": 0.4013070634317397,
-    "markov_lambda": 0.22346531278986653
+    "hot_weight": 0.26508919739043374,
+    "cold_weight": 0.0,
+    "neighbor_weight": 0.8241685337024843,
+    "carryover_weight": 0.09914979995462078,
+    "reverse_weight": 0.287412196493391,
+    "poisson_lambda": 0.5,
+    "markov_lambda": 0.1885470147661608
   },
   "fitness": {
-    "hit_at_15": 1.99,
-    "hit_at_20": 2.59,
-    "mean_rank": 23.15916666666667,
-    "train_fitness": 2.45,
-    "val_fitness": 1.99,
-    "combined_fitness": 2.0235351851851853
+    "hit_at_15": 1.98,
+    "hit_at_20": 2.61,
+    "mean_rank": 23.096666666666664,
+    "train_fitness": 2.6,
+    "val_fitness": 1.98,
+    "combined_fitness": 2.0786740740740743
   },
   "baseline": {
     "hit_at_15": 2.0,
